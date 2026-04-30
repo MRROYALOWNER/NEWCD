@@ -1,0 +1,5 @@
+# Install dependencies
+pip install telebot Flask aiogram requests
+
+# Run bot
+python bgmi_destroyer_bot.py
