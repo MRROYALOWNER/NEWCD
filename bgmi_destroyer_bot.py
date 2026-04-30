@@ -21,7 +21,7 @@ API_SERVER_PORT = 5000
 ADMIN_ID = "7405100099"
 
 # Telegram Bot Token (update with your bot token)
-TELEGRAM_TOKEN = "8099991865:AAF9OQFWaopIZDJZyNgZqaeEpsaSWd1RA_A"
+TELEGRAM_TOKEN = "8608060914:AAHU7VpD1Atof6b3vuCjNb4rBlM86v6YQEc"
 
 # Try to import telebot
 try:
